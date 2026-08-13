@@ -8,5 +8,5 @@ NB: A C compiler must be installed to run this program
 2. Execute file produced from compilation
 3. Enter the number of philosophers at the table
 
-Help and Documentation
+Help and Documentation<br>
 The Capstone.pdf file gives some context on the problem and my solution for it, as well as my experience in developing the solution
